@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Enter Name</title>
+</head>
+<body>
+<h1>Welcome</h1>
+<p>Please enter your name to receive a greeting.</p>
+
+<form action="/api/greet" method="POST">
+  <input type="text" name="name" placeholder="Enter your name" required />
+  <button type="submit">Get Greeting</button>
+</form>
+</body>
+</html>
